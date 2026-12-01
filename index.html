@@ -10,6 +10,32 @@
   </style>
 </head>
 <body>
+  <!-- BRUTE88 SPLASH FIRST - ADDED, OLD CONTENT BELOW UNTOUCHED -->
+<div id="splash" style="position:fixed;inset:0;background:#000;color:#fff;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Arial;">
+  <h1 style="font-size:48px;letter-spacing:6px;margin:0;">BRUTE88</h1>
+  <p style="color:#00ff88;">Gaborone, Botswana</p>
+  <button onclick="showMain()" style="margin-top:20px;padding:14px 28px;background:#000;color:#fff;border:1px solid #fff;font-size:16px;cursor:pointer;">ENTER →</button>
+</div>
+
+<div id="mainScreen" style="position:fixed;inset:0;background:#000;color:#fff;z-index:9998;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Arial;">
+  <h1>BRUTE88 LABORATORY</h1>
+  <p>Logic. Continuity. Proof.</p>
+  <p>Founded by David Kojo Yeboah Korankye</p>
+  <button onclick="enterHome()" style="margin-top:20px;padding:14px 28px;background:#000;color:#fff;border:1px solid #fff;font-size:16px;cursor:pointer;">ENTER BRUTE88 →</button>
+  <p style="margin-top:40px;font-size:11px;color:#888;">© 2026 Brute88 Laboratory</p>
+</div>
+
+<script>
+function showMain(){
+  document.getElementById('splash').style.display='none';
+  document.getElementById('mainScreen').style.display='flex';
+}
+function enterHome(){
+  document.getElementById('mainScreen').style.display='none';
+  document.getElementById('splash').style.display='none';
+}
+</script>
+<!-- END SPLASH FIRST -->
 
 <!-- HERO - YO + HEY - CLEAN -->
 <div style="width:100%; background:#000;">
